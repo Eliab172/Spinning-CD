@@ -16,6 +16,8 @@ and a USB-c module.
 **Overview**
 
 The Spining Cd is 3D printed case that has 3 separate parts that connect the first part is the disc with rings of grip holding the motor connected to a shaft that can be connected to a motor. The Second case is the holding case that holds the Cd disc that function is just to make sure the CD Spinner is not spinning out. The last base piece that is on the bottom is where all the electronics are. 
+The Spinning CD function is for it to spin a 3d printed disc that is connect to a motor so it could spin your favorite CDs. 
+I wanted to make this because I saw that most art wasn't very personal to people who change during life, this projected can change based on people personalities from CD's
 
 **Features**
 
@@ -63,8 +65,6 @@ USB type C Female Port --> Rocket Switch --> potentiometer --> NMOS transistor m
 - Only pictures show rendering of 3D model, schematic, and TinkerCad circuit
 
 - No real life build (for now!)
-
-- No assembly needed just a soldering circuit then place each part on top of each other!
   
 - Sorry for long links for BOM
 
