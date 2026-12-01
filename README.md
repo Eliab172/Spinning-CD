@@ -15,9 +15,10 @@ and a USB-c module.
 
 **Overview**
 
-The Spining Cd is 3D printed case that has 3 separate parts that connect the first part is the disc with rings of grip holding the motor connected to a shaft that can be connected to a motor. The Second case is the holding case that holds the Cd disc that function is just to make sure the CD Spinner is not spinning out. The last base piece that is on the bottom is where all the electronics are. 
-The Spinning CD function is for it to spin a 3d printed disc that is connect to a motor so it could spin your favorite CDs. 
-I wanted to make this because I saw that most art wasn't very personal to people who change during life, this projected can change based on people personalities from CD's
+The Spining Cd is 3D printed case that has 4 separate parts that connect to each other.The first part is the cover of the Spinning Cd making so the CD doesn't spin out. The second is the disc that is connected to a motor throw a 3D printed holder so it doesn't move while powered.The 3rd is another 3D printed case that holds the disc so it can spin freely. Finally the last 3D piece is as a base for all the electronics to stay and letting the Spining Cd sit in place on any surface. 
+
+The Spinning CD main function is to spin a 3D printed disc so it could spin your favorite CDs in your own collection! 
+I wanted to make this because I saw that most art wasn't very personal to people who change their uniqueness's and personality during life, this projected can change based on people personalities from there favorite CD's. 
 
 **Features**
 
@@ -58,6 +59,36 @@ USB type C Female Port --> Rocket Switch --> potentiometer --> NMOS transistor m
 
 
 (Switch not included due to no switch control on TinkerCAD) (Would start from USB type-C female port (Power source) to switch then exit out to potentiometer) 
+
+
+### Assembly ###
+
+
+1. First connect the motor onto the disc snapping it into place 
+
+<img width="904" height="742" alt="Screenshot 2026-11-30 8 07 36 PM" src="https://github.com/user-attachments/assets/4365f8c2-6a53-4607-b89b-d58c5ede76ce" />
+
+2. Next hot glue the USB-c female port to the electronic base (be careful not to hot glue the actual USB-C pins but instead hot glue the bottom of the USB-c onto the electronic base so it won't heat up the USB module.  
+
+<img width="667" height="649" alt="Screenshot 2026-11-30 7 53 50 PM" src="https://github.com/user-attachments/assets/3176ddaf-e5a5-4542-b52c-634b9059d26e" />
+
+3. Next hot glue and connect the potentiometer onto the electronic base like so (hot glue the potentiometer base onto the electronic base)
+
+<img width="608" height="690" alt="Screenshot 2026-11-30 8 36 43 PM" src="https://github.com/user-attachments/assets/f4a1dd55-8383-4865-a183-9fe2e1244da7" />
+
+4. Lightly hot glue the mosfet (be careful the Mosfet may get hot so be cautious) onto the electronic base
+
+<img width="567" height="549" alt="Screenshot 2026-11-30 8 17 08 PM" src="https://github.com/user-attachments/assets/c0b76a84-145d-4705-8b10-40387cd207bc" />
+
+5. Connect the Rocket switch onto the electronic base and hot glue it around the electronic base hole like so 
+
+<img width="785" height="838" alt="Screenshot 2026-11-30 8 30 40 PM" src="https://github.com/user-attachments/assets/1b80c0f3-11b4-4f05-9bf4-d58bc797ccef" />
+
+6. Finally connect eveything by snapping the top cover (dark brown-reddish) with the disc's shaft (the yellow one) and hot glue the disc's shaft onto the electronic base (the brown one) the motor will also connect to the bottom of the electronic base too so you can connect power and ground to it)
+
+<img width="817" height="628" alt="Screenshot 2026-11-30 8 32 50 PM" src="https://github.com/user-attachments/assets/c852d2a0-0007-4864-a1b1-44f0c9890e0e" />
+
+
 
 ### MORE ###
 - There is no firmware or code for this specific project 
