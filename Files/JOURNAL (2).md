@@ -1,8 +1,8 @@
 ---
-title: "Spinning CD"
-author: "luckyguy172eliab"
-description: "I will be making a Spinning CD made by motor used by on shape 3D printer and custom circuited and wired "
-created_at: "2026-10-28"
+Title: "Spinning CD"
+Author: "luckyguy172eliab"
+Description: "I will be making a Spinning CD made by motor used by on shape 3D printer and custom circuited and wired "
+Created_at: "2026-10-28"
 ---
 
 # 2026-11-17: Prototype for Spinning CD! 3D printed!
