@@ -100,6 +100,7 @@ USB type C Female Port --> Rocket Switch --> potentiometer --> NMOS transistor m
   
 - Sorry for long links for BOM
 
+-https://cad.onshape.com/documents/432706d2719ace1704106f23/w/be40ce240dd23c4e41edff96/e/134650a2a4d9e0a3f461eebe?renderMode=0&uiState=6b1ddafdc025c3e7ad94c516 Link for Onshape
   
 ### (MORE IMAGES) ###
 
